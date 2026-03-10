@@ -1,6 +1,8 @@
 data/
 results/
+models/
 __pycache__/
 *.pyc
 .DS_Store
-
+*.log
+.env
